@@ -19,13 +19,13 @@
 <tr>
 <td width="60%" valign="top">
 
-I'm a **3rd-year ECE (IoT) student at NSUT (Netaji Subhas University of Technology)**, graduating in 2027 — but most of my clock time actually goes into shipping software, not circuits. I like taking an idea from a blank file to something that actually runs in production, and I spend a good chunk of my day on DSA — Java is my weapon of choice.
+I'm a **Final-year ECE (IoT) student at NSUT (Netaji Subhas University of Technology)**, graduating in 2027 — but most of my clock time actually goes into shipping software, not circuits. I like taking an idea from a blank file to something that actually runs in production, and I spend a good chunk of my day on DSA — Java is my weapon of choice.
 
 - 🎓 **ECE (IoT)** @ NSUT — Class of 2027
 - 🛠️ Full-stack dev — comfortable end-to-end on the **MERN stack**
 - 🧩 Deep focus on **DSA & problem solving** (Java)
 - 🌍 Open-source contributor — **GSSoC**
-- 💼 Prior internship experience @ **Nexel**
+- 💼 Prior internship experience @ **GOmed**
 - 🎯 Actively interviewing for **SDE Internship / New-Grad** roles
 - ⚡ Fun fact: my LeetCode streak has stayed unbroken for over a year
 
